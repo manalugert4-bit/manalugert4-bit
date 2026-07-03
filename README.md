@@ -1,16 +1,13 @@
-## Hi there 👋
+# Halo! 👋 Saya manalugert4-bit
 
-<!--
-**manalugert4-bit/manalugert4-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+4-bit enthusiast yang percaya bahwa dari hal kecil bisa jadi besar. Setiap bit berarti!
 
-Here are some ideas to get you started:
+## 🔢 4-bit Philosophy
+- Start small
+- Think big
+- Grow steadily
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Learning Path
+Dari 4-bit menuju 64-bit! Pelan-pelan tapi pasti.
+
+*"Every bit counts!"* 💾
